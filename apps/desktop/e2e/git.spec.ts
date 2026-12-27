@@ -301,3 +301,4 @@ test('with a git too old, the window opens and says why, and Lo keeps no cache',
     await app.close();
   }
 });
+// and one more 75378
