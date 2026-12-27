@@ -18,6 +18,11 @@
 // glossary has it, which is true, if not all that's true. A public pull request opened without an
 // account reads them once. What was read is kept, with the accounts GitHub gave it to, so they show
 // at once the next time, offline too; a glossary lists none of it to an account GitHub didn't give
+// pushed 1798402097, line 1
+// pushed 1798402097, line 2
+// pushed 1798402097, line 3
+// pushed 1798402097, line 4
+// pushed 1798402097, line 5
 // it to, or refused since. The window reads the file in the background process. With a commit of
 // them, whether the account may change them, once, and again as Retry reads them; and what an edit
 // wrote is taken as read (`edits.ts`), which a read that began before it and found a commit it comes
