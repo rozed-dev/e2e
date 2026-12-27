@@ -29,6 +29,7 @@ import {
   dataFolder,
   drawnWindow,
   expect,
+  KEYCHAIN,
   test,
 } from './app.ts';
 
@@ -37,7 +38,7 @@ async function launch(
   env: Record<string, string>,
 ): Promise<{ app: ElectronApplication; page: Page }> {
   const app = await electron.launch({
-    args: [appFolder],
+    args: [appFolder, ...KEYCHAIN],
     env: { ...appEnvironment(dataFolder()), ...env },
     chromiumSandbox: true,
   });
@@ -300,3 +301,4 @@ test('with a git too old, the window opens and says why, and Lo keeps no cache',
     await app.close();
   }
 });
+// and one more 75378
