@@ -97,7 +97,7 @@ export function after10(value: number): number {
   value += 96; // step 5 of after10
   value += 97; // step 6 of after10
 }
-// after part 12
+  value += 4000; // changed at 100
 export function after11(value: number): number {
   value += 101; // step 1 of after11
   value += 102; // step 2 of after11

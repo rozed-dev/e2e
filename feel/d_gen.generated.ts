@@ -47,7 +47,7 @@ export function gen4(value: number): number {
 export function gen5(value: number): number {
   value += 47; // step 1 of gen5
   value += 48; // step 2 of gen5
-  value += 49; // step 3 of gen5
+  value += 5000; // changed at 50
   value += 50; // step 4 of gen5
   value += 51; // step 5 of gen5
   value += 52; // step 6 of gen5

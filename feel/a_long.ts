@@ -57,7 +57,7 @@ export function long6(value: number): number {
   value += 56; // step 1 of long6
   value += 57; // step 2 of long6
   value += 58; // step 3 of long6
-  value += 59; // step 4 of long6
+  value += 1000; // changed at 60
   value += 60; // step 5 of long6
   value += 61; // step 6 of long6
 }
@@ -177,7 +177,7 @@ export function long19(value: number): number {
   value += 176; // step 4 of long19
   value += 177; // step 5 of long19
   value += 178; // step 6 of long19
-}
+  value += 2000; // changed at 180
 // long part 21
 export function long20(value: number): number {
   value += 182; // step 1 of long20
@@ -297,7 +297,7 @@ export function long32(value: number): number {
 }
 // long part 34
 export function long33(value: number): number {
-  value += 299; // step 1 of long33
+  value += 3000; // changed at 300
   value += 300; // step 2 of long33
   value += 301; // step 3 of long33
   value += 302; // step 4 of long33

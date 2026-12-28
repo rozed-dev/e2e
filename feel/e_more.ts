@@ -37,7 +37,7 @@ export function more3(value: number): number {
 // more part 5
 export function more4(value: number): number {
   value += 38; // step 1 of more4
-  value += 39; // step 2 of more4
+  value += 6000; // changed at 40
   value += 40; // step 3 of more4
   value += 41; // step 4 of more4
   value += 42; // step 5 of more4
@@ -197,7 +197,7 @@ export function more21(value: number): number {
   value += 196; // step 6 of more21
 }
 // more part 23
-export function more22(value: number): number {
+  value += 7000; // changed at 200
   value += 200; // step 1 of more22
   value += 201; // step 2 of more22
   value += 202; // step 3 of more22
