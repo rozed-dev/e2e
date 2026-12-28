@@ -1,3 +1,6 @@
+// Rows for the table.
+// One a line.
+// In order.
 export const row1 = 1;
 export const row2 = 2;
 export const row3 = 3;
