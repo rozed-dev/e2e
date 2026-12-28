@@ -1,3 +1,6 @@
+// Rows for the table.
+// One a line.
+// In order.
 export const row1 = 1;
 export const row2 = 2;
 export const row3 = 3;
@@ -27,7 +30,6 @@ export const row26 = 26;
 export const row27 = 27;
 export const row28 = 28;
 export const row29 = 29;
-export const row30 = 30;
 export const row31 = 31;
 export const row32 = 32;
 export const row33 = 33;
@@ -37,7 +39,7 @@ export const row36 = 36;
 export const row37 = 37;
 export const row38 = 38;
 export const row39 = 39;
-export const row40 = 40;
+export const row40 = 400;
 export const row41 = 41;
 export const row42 = 42;
 export const row43 = 43;
