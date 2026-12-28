@@ -57,11 +57,13 @@ jobs:
       - name: Build the checker
         shell: bash
         run: |
+          npm install --silent --prefix "$RUNNER_TEMP/tools" pnpm@12.18.0
+          export PATH="$RUNNER_TEMP/tools/node_modules/.bin:$PATH"
           git clone --quiet --filter=blob:none --no-checkout https://github.com/withlo/lo "$RUNNER_TEMP/lo"
           cd "$RUNNER_TEMP/lo"
           git checkout --quiet 5dbc244d2846c6f831feffb942f47ed81693ba91
-          npx --yes pnpm@12.18.0 install --frozen-lockfile --filter '@withlo/overview...'
-          npx --yes pnpm@12.18.0 --filter @withlo/overview build
+          pnpm install --frozen-lockfile --filter '@withlo/overview...'
+          pnpm --filter @withlo/overview build
       - name: Catch up
         env:
           GITHUB_TOKEN: ${{ github.token }}
