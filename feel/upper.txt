@@ -17,7 +17,7 @@ upper line 16
 upper line 17
 upper line 18
 upper line 19
-upper line 20
+upper line 20, by the upper layer
 upper line 21
 upper line 22
 upper line 23
@@ -57,8 +57,6 @@ upper line 56
 upper line 57
 upper line 58
 upper line 59
-upper line 60
-upper line 61
 upper line 62
 upper line 63
 upper line 64
