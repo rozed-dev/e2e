@@ -7,7 +7,8 @@ shared line 6
 shared line 7
 shared line 8
 shared line 9
-shared line 10
+shared line 10, by the lower layer
+and one more
 shared line 11
 shared line 12
 shared line 13
